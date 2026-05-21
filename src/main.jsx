@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { Check, Eye, Gift, Heart, PartyPopper, Trophy, Volume2, VolumeX } from "lucide-react";
+import birthdayLetter from "./letterContent";
 import "./styles.css";
 
 const backgrounds = [
@@ -29,14 +30,6 @@ const cakes = [
   { id: "choco", label: "Cokelat", frosting: "#fef3c7", base: "#7c2d12", accent: "#f59e0b" },
   { id: "matcha", label: "Matcha", frosting: "#ecfccb", base: "#65a30d", accent: "#bef264" },
   { id: "blueberry", label: "Blueberry", frosting: "#dbeafe", base: "#6366f1", accent: "#93c5fd" },
-];
-
-const birthdayLetter = [
-  "Selamat ulang tahun, Raffa.",
-  "Gua tau ini cuma halaman kecil yang dibuat dengan segala drama lampu, dekorasi, dan presentasi dadakan. Tapi serius, gua pengen hari ini kerasa sedikit beda buat lu.",
-  "Semoga di umur baru ini, hal-hal yang lagi lu usahain pelan-pelan nemu jalannya. Semoga lu dikasih banyak alasan buat ngerasa lega, ketawa tanpa mikir panjang, dan percaya kalau hidup masih nyimpen banyak hal baik buat lu.",
-  "Makasih udah jadi Raffa yang sering fekslot, ngeselin, suka cerita gk jelas, susah gamon, nge ninja, tapi tetep punya cara sendiri buat bikin orang sekitar ngerasa nyaman. Jangan buru-buru jadi versi sempurna dari diri lu. Jadi versi yang lebih tenang, lebih kuat, dan lebih bahagia juga udah keren banget.",
-  "Hari ini lu boleh ngerasa spesial. Soalnya emang iya.",
 ];
 
 const may22Slides = [
